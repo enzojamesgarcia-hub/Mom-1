@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dr. Stephanie Duncan Garcia</title>
+<meta name="claude:search" content="A one-page contact website for a single-doctor clinic in Miami. Visitors find the phone, email, address and hours, and can copy the phone or email. Alabaster background with evergreen and fog colors and an illustration of palms in morning mist. Also: doctor's office site, medical practice landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<style>
+:root{--alabaster:#f3f1e9;--evergreen:#1d3f34;--soft:#48635a;--fog:#d3dcd8;--mist:#e4e9e5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{color-scheme:light;margin:0;background:var(--alabaster);color:var(--evergreen);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(5vw,20px)}
+.in{max-width:1120px;margin:auto}
+h1,h2,.big{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #6f9385;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:25px;font:600 16px Figtree,system-ui,sans-serif;text-decoration:none;border:1.5px solid var(--evergreen);cursor:pointer;transition:background .2s,color .2s}
+.btn.full{background:var(--evergreen);color:var(--alabaster)}
+.btn.full:hover{background:#2c5748}
+.btn.line:hover{background:var(--fog)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding-block:clamp(20px,4vw,56px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,52px)}
+.hero p{color:var(--soft);font-size:19px;margin:16px 0 28px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{display:block;width:100%;height:clamp(260px,46vw,500px);border-radius:clamp(120px,24vw,260px) clamp(120px,24vw,260px) 20px 20px}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1;height:290px;border-radius:170px 170px 20px 20px}.btn{flex:1 1 auto}}
+</style>
+<main>
+<section class="band hero"><div class="in">
+  <div>
+    <h1>Dr. Stephanie Duncan Garcia</h1>
+    <p>Medical clinic in Miami, Florida</p>
+    <div class="acts">
+      <a class="btn full" href="tel:+13055550100">Call the clinic</a>
+      <a class="btn line" href="#contact">Contact details</a>
+    </div>
+  </div>
+  <svg viewBox="0 0 480 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Palm trees standing in morning fog beside calm water">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c9c3"/><stop offset="1" stop-color="#eceee6"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6e1"/><stop offset="1" stop-color="#94aea4"/></linearGradient>
+      <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceee6" stop-opacity="0"/><stop offset=".55" stop-color="#eceee6" stop-opacity=".85"/><stop offset="1" stop-color="#eceee6" stop-opacity="0"/></linearGradient>
+      <g id="palm">
+        <path d="M-5 0C-2-70 4-130 18-196L25-194C15-130 10-70 9 0Z"/>
+        <path d="M21-196C-4-232-46-232-74-196C-44-212-12-210 21-196Z"/>
+        <path d="M21-196C-14-210-50-190-60-146C-40-178-12-192 21-196Z"/>
+        <path d="M21-196C8-240-18-262-50-262C-22-248 0-228 21-196Z"/>
+        <path d="M21-196C26-242 52-266 84-264C56-248 38-228 21-196Z"/>
+        <path d="M21-196C48-232 92-230 116-192C88-210 54-210 21-196Z"/>
+        <path d="M21-196C58-208 92-186 98-142C80-176 54-192 21-196Z"/>
+        <path d="M21-196C6-186-14-160-14-124C-4-154 8-176 21-196Z"/>
+        <path d="M21-196C40-186 56-160 54-126C46-154 34-178 21-196Z"/>
+      </g>
+    </defs>
+    <path fill="url(#sky)" d="M0 0H480V500H0Z"/>
+    <circle cx="300" cy="180" r="56" fill="#f8f6ee"/>
+    <path fill="url(#sea)" d="M0 345H480V500H0Z"/>
+    <path fill="#b3c4bd" d="M0 346C60 326 130 334 190 340C270 322 380 326 480 342V352H0Z"/>
+    <g fill="#a9bdb5"><use href="#palm" transform="translate(212 344) scale(.5)"/><use href="#palm" transform="translate(402 340) scale(-.58 .58)"/></g>
+    <path fill="url(#haze)" d="M0 250H480V400H0Z"/>
+    <path fill="#6f9385" d="M480 388C400 380 330 396 262 420H480Z"/>
+    <use href="#palm" fill="#6f9385" transform="translate(385 396) scale(.95)"/>
+    <path fill="url(#haze)" d="M0 330H480V460H0Z"/>
+    <g stroke="#f3f1e9" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M250 446H330M300 462H410M230 478H290"/></g>
+    <path fill="#1d3f34" d="M0 436C80 420 170 440 262 500H0Z"/>
+    <use href="#palm" fill="#1d3f34" transform="translate(118 452) scale(1.35)"/>
+  </svg>
+</div></section>
+
+<style>
+.contact{background:var(--fog);padding-block:clamp(40px,6vw,72px)}
+.contact h2{font-size:clamp(32px,4vw,40px)}
+.note{color:var(--soft);font-size:15px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:var(--alabaster);border-radius:20px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.card h3{margin:0;font-size:15px;font-weight:600;color:var(--soft)}
+.big{font-size:clamp(23px,2.8vw,30px);line-height:1.2;overflow-wrap:anywhere;font-style:normal}
+.big a{text-decoration:none}.big a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.copy{margin-top:auto;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--mist);color:var(--evergreen);font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}
+.copy:hover{background:var(--fog)}
+dl{margin:0;width:100%}dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 16px;padding:7px 0}
+dl div+div{border-top:1px solid var(--fog)}dd{margin:0;font-weight:500}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="in">
+  <h2>Contact the clinic</h2>
+  <p class="note">Sample phone, email, address and hours. Replace before sharing.</p>
+  <div class="grid">
+    <div class="card"><h3>Phone</h3><p class="big"><a href="tel:+13055550100">(305) 555-0100</a></p><button class="copy" id="copy-phone" data-copy="(305) 555-0100">Copy number</button></div>
+    <div class="card"><h3>Email</h3><p class="big"><a href="mailto:office@example.com">office@example.com</a></p><button class="copy" id="copy-email" data-copy="office@example.com">Copy email</button></div>
+    <div class="card"><h3>Address</h3><address class="big">123 Example Street<br>Miami, Florida</address></div>
+    <div class="card"><h3>Hours</h3><dl>
+      <div><dt>Monday to Friday</dt><dd>9:00 am – 5:00 pm</dd></div>
+      <div><dt>Saturday and Sunday</dt><dd>Closed</dd></div>
+    </dl></div>
+  </div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--evergreen);color:var(--alabaster);padding-block:28px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+</style>
+<footer class="band"><div class="in">
+  <p>Dr. Stephanie Duncan Garcia, Miami</p>
+  <p>In an emergency, call 911.</p>
+</div></footer>
+
+<script>
+{
+  for (const b of document.querySelectorAll('.copy')) {
+    const label = b.textContent;
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
+      catch { b.textContent = 'Press and hold the text to copy'; }
+      setTimeout(() => { b.textContent = label; }, 2000);
+    });
+  }
+}
+</script>
+</body>
+</html>
