@@ -5,7 +5,7 @@
 <title>Dr. Stephanie Duncan Garcia</title>
 <meta name="claude:search" content="A one-page contact website for a single-doctor clinic in Miami. Visitors find the phone, email, address and hours, and can copy the phone or email. Alabaster background with evergreen and fog colors and an illustration of palms in morning mist. Also: doctor's office site, medical practice landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231d3f34'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%23f3f1e9' stroke-width='7'/%3E%3C/svg%3E">
 <style>
 :root{--alabaster:#f3f1e9;--evergreen:#1d3f34;--soft:#48635a;--fog:#d3dcd8;--mist:#e4e9e5}
 *{box-sizing:border-box;min-width:0}
@@ -27,12 +27,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #6f9385;outline-offset:3p
 <body>
 
 <style>
-.hero{padding-block:clamp(20px,4vw,56px)}
+.hero{padding-block:clamp(24px,5vw,64px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(38px,5.4vw,52px)}
-.hero p{color:var(--soft);font-size:19px;margin:16px 0 28px}
+.hero h1{font-size:clamp(42px,6vw,64px);letter-spacing:-.025em}
+.hero p{color:var(--soft);font-size:19px;margin:18px 0 30px}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
-.hero svg{display:block;width:100%;height:clamp(260px,46vw,500px);border-radius:clamp(120px,24vw,260px) clamp(120px,24vw,260px) 20px 20px}
+.hero svg{display:block;width:100%;height:clamp(280px,42vw,480px);border-radius:clamp(140px,24vw,240px) clamp(140px,24vw,240px) 20px 20px;box-shadow:0 20px 50px rgb(29 63 52 / 8%)}
 @media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1;height:290px;border-radius:170px 170px 20px 20px}.btn{flex:1 1 auto}}
 </style>
 <main>
@@ -78,26 +78,24 @@ a:focus-visible,button:focus-visible{outline:3px solid #6f9385;outline-offset:3p
 </div></section>
 
 <style>
-.contact{background:var(--fog);padding-block:clamp(40px,6vw,72px)}
-.contact h2{font-size:clamp(32px,4vw,40px)}
-.note{color:var(--soft);font-size:15px;margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
-.card{background:var(--alabaster);border-radius:20px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.card h3{margin:0;font-size:15px;font-weight:600;color:var(--soft)}
+.contact{background:var(--fog);padding-block:clamp(48px,7vw,84px);position:relative}
+.contact h2{font-size:clamp(36px,4.6vw,48px);letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.card{background:var(--alabaster);border:1px solid rgb(29 63 52 / 7%);border-radius:20px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:170px;box-shadow:0 10px 30px rgb(29 63 52 / 5%)}
+.card h3{margin:0;font-size:13px;font-weight:600;color:var(--soft);letter-spacing:.12em;text-transform:uppercase}
 .big{font-size:clamp(23px,2.8vw,30px);line-height:1.2;overflow-wrap:anywhere;font-style:normal}
 .big a{text-decoration:none}.big a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
-.copy{margin-top:auto;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--mist);color:var(--evergreen);font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}
-.copy:hover{background:var(--fog)}
+.copy{margin-top:auto;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--mist);color:var(--evergreen);font:600 15px Figtree,system-ui,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+.copy:hover{background:#cbd7d1}.copy:active{transform:scale(.98)}
 dl{margin:0;width:100%}dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 16px;padding:7px 0}
 dl div+div{border-top:1px solid var(--fog)}dd{margin:0;font-weight:500}
-@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}.card{min-height:150px}}
 </style>
 <section class="band contact" id="contact"><div class="in">
   <h2>Contact the clinic</h2>
-  <p class="note">Sample phone, email, address and hours. Replace before sharing.</p>
   <div class="grid">
-    <div class="card"><h3>Phone</h3><p class="big"><a href="tel:+13055550100">(305) 555-0100</a></p><button class="copy" id="copy-phone" data-copy="(305) 555-0100">Copy number</button></div>
-    <div class="card"><h3>Email</h3><p class="big"><a href="mailto:office@example.com">office@example.com</a></p><button class="copy" id="copy-email" data-copy="office@example.com">Copy email</button></div>
+    <div class="card"><h3>Phone</h3><p class="big"><a href="tel:+13055550100">(305) 555-0100</a></p><button class="copy" id="copy-phone" data-copy="(305) 555-0100" aria-live="polite">Copy number</button></div>
+    <div class="card"><h3>Email</h3><p class="big"><a href="mailto:office@example.com">office@example.com</a></p><button class="copy" id="copy-email" data-copy="office@example.com" aria-live="polite">Copy email</button></div>
     <div class="card"><h3>Address</h3><address class="big">123 Example Street<br>Miami, Florida</address></div>
     <div class="card"><h3>Hours</h3><dl>
       <div><dt>Monday to Friday</dt><dd>9:00 am – 5:00 pm</dd></div>
